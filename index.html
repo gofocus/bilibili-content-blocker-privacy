@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B站内容筛选器（非官方）· 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1e1b4b;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --brand: #6d28d9;
+      --pink: #db2777;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(37, 99, 235, 0.12), transparent 30rem),
+        radial-gradient(circle at 96% 8%, rgba(219, 39, 119, 0.10), transparent 28rem),
+        linear-gradient(180deg, #f8f7ff 0%, #fdf2f8 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      width: min(880px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 54px 0 80px;
+    }
+    .hero {
+      padding: 34px 30px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 94% 8%, rgba(255, 255, 255, 0.22), transparent 30%),
+        linear-gradient(135deg, #1e3a8a 0%, #6d28d9 52%, #db2777 100%);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(76, 29, 149, 0.18);
+    }
+    .eyebrow {
+      margin: 0;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      opacity: 0.78;
+    }
+    h1 {
+      margin: 10px 0 8px;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+    }
+    .hero p {
+      margin: 0;
+      max-width: 680px;
+      font-size: 14px;
+      opacity: 0.85;
+    }
+    .card {
+      margin-top: 18px;
+      padding: 26px 28px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 16px 40px rgba(76, 29, 149, 0.08);
+      backdrop-filter: blur(10px);
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+    }
+    h2:first-child { margin-top: 0; }
+    p, li { color: #475569; font-size: 14px; }
+    ul { padding-left: 1.25em; }
+    code {
+      padding: 1px 5px;
+      color: #6d28d9;
+      background: #f5f3ff;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+    }
+    .note {
+      margin-top: 18px;
+      padding: 14px 16px;
+      color: #92400e;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 12px;
+      font-size: 13px;
+    }
+    .footer {
+      margin-top: 18px;
+      color: #94a3b8;
+      font-size: 12px;
+      text-align: center;
+    }
+    a { color: var(--brand); }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">PRIVACY POLICY</p>
+      <h1>B站内容筛选器（非官方）</h1>
+      <p>本隐私政策说明该 Chrome 扩展如何处理与保护你的数据。最后更新：2026 年 12 月 15 日。</p>
+    </header>
+
+    <article class="card">
+      <h2>一、概要</h2>
+      <p>
+        本扩展用于在哔哩哔哩（bilibili.com）网页中，根据你自定义的关键词隐藏视频卡片，
+        并可选地通过 B 站页面自带的「内容不感兴趣」按钮减少类似推荐。
+        本扩展不是哔哩哔哩官方产品，与哔哩哔哩无关联。
+      </p>
+      <p>
+        本扩展不会把数据传输到开发者服务器，不出售数据，不投放广告，
+        不接入第三方统计或分析服务。
+      </p>
+
+      <h2>二、扩展处理的数据</h2>
+      <ul>
+        <li><strong>B 站页面内容</strong>：视频标题、页面上可见的标签/分区文字，仅在你的浏览器中用于匹配关键词。</li>
+        <li><strong>设置数据</strong>：屏蔽开关、关键词、白名单、各类别开关和自动反馈开关。</li>
+        <li><strong>反馈去重记录</strong>：如果开启自动反馈，会保存最近已反馈视频的 BV 号（或视频标识）和时间戳，最多 2000 条，保留 30 天，用于避免重复点击。</li>
+      </ul>
+      <p>本扩展不读取或保存你的账号密码、Cookie、私信、收藏夹、完整浏览历史或支付信息。</p>
+
+      <h2>三、数据用途</h2>
+      <ul>
+        <li>在本地判断页面上的视频卡片是否命中你设置的关键词。</li>
+        <li>保存并恢复你的过滤设置。</li>
+        <li>避免对同一个视频重复触发「内容不感兴趣」。</li>
+      </ul>
+
+      <h2>四、存储位置与保留期限</h2>
+      <p>
+        上述数据均保存在本机 Chrome 扩展存储（<code>chrome.storage.local</code>）中。
+        设置会一直保留，直到你删除扩展或清除扩展数据；已反馈记录按 30 天自动过期，最多保留 2000 条。
+      </p>
+
+      <h2>五、自动点「内容不感兴趣」</h2>
+      <p>
+        该功能默认关闭，需要你在扩展弹窗或设置页手动开启。开启后，扩展会在隐藏命中卡片时，
+        通过 B 站页面自身的「⋯ → 内容不感兴趣」入口，触发 B 站原本就会发出的反馈请求。
+        该请求由哔哩哔哩页面发出，B 站会根据其隐私政策处理相关数据。本扩展不直接调用该接口，
+        也不会把反馈记录发送给开发者。
+      </p>
+      <p>如不希望产生此类反馈请求，请保持该开关关闭。</p>
+
+      <h2>六、第三方共享</h2>
+      <p>
+        本扩展不向开发者或任何第三方出售、出租或共享你的数据。
+        唯一的第三方交互是：当你主动使用 B 站页面时，B 站自身会接收页面请求与自动反馈请求，
+        这部分受哔哩哔哩的隐私政策和服务条款约束。
+      </p>
+
+      <h2>七、权限说明</h2>
+      <ul>
+        <li><code>storage</code>：保存过滤设置和去重记录。</li>
+        <li>
+          B 站站点访问权限（<code>www.bilibili.com</code>、<code>search.bilibili.com</code>、
+          <code>space.bilibili.com</code>、<code>t.bilibili.com</code>）：
+          在这些页面自动运行内容脚本，识别并隐藏视频卡片。
+        </li>
+      </ul>
+      <p>扩展不申请其他网站的访问权限，也不申请标签页、下载、历史记录等权限。</p>
+
+      <h2>八、你的控制</h2>
+      <ul>
+        <li>随时在弹窗或设置页关闭总开关或自动反馈。</li>
+        <li>随时修改或清空关键词和白名单。</li>
+        <li>卸载扩展会删除扩展在本机保存的数据。</li>
+      </ul>
+
+      <h2>九、数据安全</h2>
+      <p>
+        数据仅保存在你的浏览器扩展存储中，不经过开发者服务器。请自行保护设备与 Chrome 账号安全；
+        如果你在共享设备上使用，卸载扩展或清除扩展数据即可删除本地记录。
+      </p>
+
+      <h2>十、政策变更</h2>
+      <p>
+        如果扩展的数据处理方式发生实质变化，本页面会更新，并在扩展更新说明或商店页面中提示。
+      </p>
+
+      <h2>十一、联系方式</h2>
+      <p>
+        如对本隐私政策有疑问，请联系：<strong>go_focus@live.cn</strong>
+      </p>
+      
+    </article>
+
+    <p class="footer">B站内容筛选器（非官方）· 与哔哩哔哩无关联</p>
+  </main>
+</body>
+</html>
